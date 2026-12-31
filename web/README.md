@@ -1,6 +1,6 @@
 # Projects 웹 클라이언트
 
-React 19.3.1 · TypeScript 7.0.2 · Vite 8.3.4 · Node.js 24.
+React 19.3.1 · TypeScript 7.0.2 · Vite 8.3.4 · Node.js 26.15.1.
 의존성 버전은 `package.json`과 `package-lock.json`에 고정합니다.
 
 ```powershell

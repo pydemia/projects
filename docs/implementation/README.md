@@ -80,7 +80,7 @@ gap으로 구분하는 표시를 운영에 반영했다. 날짜 전용 값은 �
 로컬 구현·검증을 완료했다. 전역 `내 작업`, 보기 전환과 프로젝트 이동,
 Note 문서 참조를 제공하며 실서비스 Note 본문/권한 위임·운영 배포는 별도다.
 
-Python 3.12 이상, Node.js 24, uv, Docker Compose를 사용합니다.
+Python 3.12 이상, Node.js 26.15.1, uv, Docker Compose를 사용합니다.
 구현 DB는 PostgreSQL 17.11입니다. 아래 명령은 저장소 루트에서 실행합니다.
 
 ```powershell

@@ -1,4 +1,4 @@
-FROM node:24.21.0-bookworm-slim AS tools
+FROM node:26.15.1-bookworm-slim AS tools
 RUN npm install --global @openai/codex@0.163.0
 
 FROM tools AS frontend
